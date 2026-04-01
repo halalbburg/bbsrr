@@ -1,0 +1,26 @@
+state={
+	id=1053
+	name="STATE_1053"
+	resources={
+		tungsten=5.000 #added due to Portugal Setup
+	}
+	history={
+		owner = SPR
+		victory_points = {
+			11825 3 
+		}
+		buildings = {
+            infrastructure = 3
+			industrial_complex = 1
+
+		}
+		add_core_of = SPR
+
+	}
+	provinces={
+	 3820 6936 9827 9846 11806 11809 11825 13227 
+	}
+	manpower=506676
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

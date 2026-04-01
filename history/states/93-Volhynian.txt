@@ -1,0 +1,30 @@
+state={
+	id=93
+	name="STATE_93"
+
+	history={
+		victory_points = {
+			6557 1
+		}
+		owner = POL
+		buildings = {
+            infrastructure = 2
+
+		}
+		add_core_of = POL
+		add_core_of = UKR
+		1941.1.1 = {
+			owner = SOV
+			controller = SOV
+
+		}
+
+	}
+
+	provinces={
+		 6557 13623 6435
+	}
+	manpower=25574 
+	buildings_max_level_factor=1.000
+	state_category=town
+}

@@ -1,0 +1,26 @@
+
+state={
+	id=1633
+	name="STATE_1633"
+	manpower = 12189
+	
+	state_category = rural
+	
+	history={
+		owner = USA
+		victory_points = {
+			13946 1
+		}
+		buildings = {
+            infrastructure = 2
+		}
+		add_core_of = USA
+		add_core_of = UTA
+		add_core_of = LOU
+		add_claim_by = TEX
+	}
+
+	provinces={
+		13946 13948
+	}
+}

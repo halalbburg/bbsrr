@@ -1,0 +1,23 @@
+
+state={
+	id=400
+	name="STATE_400"
+	manpower = 2115475
+	resources={
+		aluminium=14 # was: 20
+	}
+
+	state_category = town
+
+	history={
+		owner = SOV
+		buildings = {
+            infrastructure = 2
+		}
+		add_core_of = SOV
+	}
+
+	provinces={
+		45 112 119 175 3004 3017 3041 3066 3102 3103 3112 3146 3167 3177 3186 6089 6110 6124 6133 6171 6191 6213 9050 9065 9114 9146 9155 9172 9180 9192 9214 9232 10200 11025 11051 11110 11133 11149 11158 11192 
+	}
+}

@@ -1,0 +1,39 @@
+
+state={
+	id=365
+	name="STATE_365"
+	manpower = 1786933
+	
+	state_category = city
+
+	history={
+		owner = USA
+		buildings = {
+            infrastructure = 4
+			industrial_complex = 2
+			air_base = 2
+		}
+		add_core_of = USA
+		add_core_of = CSA
+		victory_points = {
+			12384 10 
+		}
+		victory_points = {
+			7583 1
+		}
+		victory_points = {
+			5090 1
+		}
+
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 3
+			}
+		}
+
+	}
+
+	provinces={
+		968 1433 5090 7583 9996 10492 12325 12384 12470 12498 
+	}
+}

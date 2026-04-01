@@ -1,0 +1,36 @@
+
+state={
+	id=291
+	name="STATE_291"
+	resources={
+		oil=15.000
+	}
+
+	history={
+		owner = IRQ
+		victory_points = {
+			12046 5 
+		}
+		buildings = {
+            infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+			air_base = 4
+
+		}
+		add_core_of = IRQ
+		1941.1.1 = {
+			owner = ENG
+			controller = ENG
+
+		}
+
+	}
+
+	provinces={
+		2004 7977 7994 12046 12726 
+	}
+	manpower=1423132
+	buildings_max_level_factor=1.000
+	state_category=town
+}

@@ -1,0 +1,29 @@
+
+state={
+	id=103
+	name="STATE_103"
+
+	history={
+		owner = YUG
+		buildings = {
+            infrastructure = 2
+			industrial_complex = 1
+
+		}
+		add_core_of = YUG
+		add_core_of = CRO
+		1941.1.1 = {
+			owner = CRO
+			controller = CRO
+
+		}
+
+	}
+
+	provinces={
+		 3974 11816 
+	}
+	manpower=314514
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

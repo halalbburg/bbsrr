@@ -1,0 +1,20 @@
+
+state={
+    id=2074
+    name="STATE_2074"
+
+    history={
+        owner = USA
+        buildings = {
+            infrastructure = 3
+        }
+        add_core_of = USA
+    }
+
+    provinces={
+        9789
+    }
+    manpower=64371
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

@@ -1,0 +1,32 @@
+state={
+	id=1788
+	name="STATE_1788"
+	
+	history={
+		owner = HSI
+		add_core_of = HSI
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+            infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1			
+
+		}
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 4
+
+			}
+
+		}
+
+	}
+	
+	provinces={
+		7988 8104 10903
+	}
+	manpower=1178723
+	buildings_max_level_factor=1.000
+	state_category=large_city
+}

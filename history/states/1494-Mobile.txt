@@ -1,0 +1,27 @@
+
+state = {
+    id=1494
+    name="STATE_1494"
+    manpower = 73454
+
+    state_category = city
+
+    history = {
+        owner = USA
+        buildings = {
+            infrastructure = 2
+			7480 = {
+				naval_base = 3
+			}
+        }
+		add_core_of = USA
+		add_core_of = CSA
+		victory_points = {
+			7480 3 
+		}
+    }
+
+    provinces={
+        7480 10520
+    }
+}

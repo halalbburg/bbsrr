@@ -1,0 +1,42 @@
+
+state={
+	id=2070
+	name="STATE_2070"
+	manpower = 1221571
+	
+	state_category = city
+
+	history={
+		owner = USA
+		buildings = {
+            infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+			11975 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = USA
+		add_core_of = CSA
+		victory_points = {
+			11975 1
+		}
+		victory_points = {
+			638 1
+		}
+		victory_points = {
+			7612 1
+		}
+
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 3
+			}
+		}
+
+	}
+
+	provinces={
+		9949 638 7612 1480 11975 10437 10465 7118 10394
+	}
+}

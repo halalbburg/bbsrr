@@ -1,0 +1,33 @@
+
+state={
+	id=679
+	name="STATE_679"
+
+	history={
+		owner = SAU
+		victory_points = {
+			5037 5 
+		}
+		victory_points = {
+			12883 1 
+		}
+		buildings = {
+            infrastructure = 1
+			12883 = {
+				naval_base = 5
+
+			}
+
+		}
+		add_core_of = SAU
+		add_core_of = HEJ
+
+	}
+
+	provinces={
+		2033 5037 12883 13337 13341
+	}
+	manpower=220000
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

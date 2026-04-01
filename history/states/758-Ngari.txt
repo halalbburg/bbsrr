@@ -1,0 +1,22 @@
+
+state={
+	id=758
+	name="STATE_758"
+
+	history={
+		owner = TIB
+		buildings = {
+            infrastructure = 0
+
+		}
+		add_core_of = TIB
+
+	}
+
+	provinces={
+		1961 8029 10802 12801 
+	}
+	manpower=1000000
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

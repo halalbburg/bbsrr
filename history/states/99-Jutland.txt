@@ -1,0 +1,42 @@
+
+state={
+	id=99
+	name="STATE_99"
+	resources={
+		aluminium=6.000
+	}
+
+	history={
+		owner = DEN
+		victory_points = {
+			6364 3 
+		}
+		victory_points = {
+			6235 3 
+		}
+		buildings = {
+            infrastructure = 4
+			industrial_complex = 3
+			air_base = 2
+			6364 = {
+				naval_base = 1
+
+			}
+
+		}
+		add_core_of = DEN
+		1941.1.1 = {
+			owner = GER
+			controller = GER
+
+		}
+
+	}
+
+	provinces={
+		6235 6364 13877
+	}
+	manpower=742222
+	buildings_max_level_factor=1.000
+	state_category=town
+}

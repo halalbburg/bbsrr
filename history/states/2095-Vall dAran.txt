@@ -1,0 +1,21 @@
+
+state={
+	id=2095
+	name="STATE_2095"
+	manpower = 7794
+	
+	state_category = pastoral
+
+	history={
+		owner = SPR
+		buildings = {
+            infrastructure = 1
+		}
+		add_core_of = SPR
+		add_core_of = CAT
+	}
+
+	provinces={
+	 3899 
+	}
+}

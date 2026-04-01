@@ -1,0 +1,24 @@
+
+state={
+	id=2085
+	name="STATE_2085"
+
+    impassable = yes
+
+	history={
+		owner = FRA
+		add_core_of = ALG
+		buildings = {
+            infrastructure = 0
+
+		}
+
+	}
+
+	provinces={
+		8681
+	}
+	manpower=9326
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+}

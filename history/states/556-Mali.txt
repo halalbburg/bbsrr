@@ -1,0 +1,25 @@
+
+state={
+	id=556
+	name="STATE_556"
+
+	history={
+		owner = FRA
+		add_core_of = MLI
+		victory_points = {
+			4927 2 
+		}
+		buildings = {
+            infrastructure = 1
+
+		}
+
+	}
+
+	provinces={
+		4927 5045 
+	}
+	manpower=1400745
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

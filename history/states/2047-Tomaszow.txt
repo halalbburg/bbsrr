@@ -1,0 +1,26 @@
+
+state={
+	id=2047
+	name="STATE_2047"
+
+	history={
+		owner = POL	
+		buildings = {
+            infrastructure = 3
+		}
+		add_core_of = POL
+		1941.1.1 = {
+			owner = GGO
+			controller = GGO
+
+		}
+
+	}
+
+	provinces={
+		11428
+	}
+	manpower=185251
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

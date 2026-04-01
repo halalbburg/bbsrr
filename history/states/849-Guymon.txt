@@ -1,0 +1,23 @@
+state={
+	id=849
+	name="STATE_849"
+
+	history={
+		owner = USA
+		buildings = {
+            infrastructure = 2
+
+		}
+		add_core_of = USA
+		add_core_of = LOU
+		add_claim_by = TEX
+
+	}
+
+	provinces={
+		12624 
+	}
+	manpower=350011
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

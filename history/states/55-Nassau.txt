@@ -1,0 +1,35 @@
+
+state={
+	id=55
+	name="STATE_55"
+
+	history={
+		owner = GER
+		buildings = {
+            infrastructure = 3
+			industrial_complex = 1
+
+		}
+		victory_points = {
+			564 3 
+		}
+		add_core_of = GER
+		add_core_of = PRE
+		add_core_of = HES
+		1939.1.1 = {
+			buildings = {
+				air_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		564 3397 3524 6549 9524 11445 11533 
+	}
+	manpower=2294232
+	buildings_max_level_factor=1.000
+	state_category=large_city
+}

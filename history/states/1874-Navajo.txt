@@ -1,0 +1,22 @@
+state={
+	id=1874
+	name="STATE_1874"
+	
+	history={
+		owner = USA
+		buildings = {
+            infrastructure = 1
+
+		}
+		add_core_of = USA
+		add_core_of = NVJ
+		add_core_of = UTA
+	}
+	
+	provinces={
+		7821 10573 13983  
+	}
+	manpower=25623
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

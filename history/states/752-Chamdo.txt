@@ -1,0 +1,32 @@
+
+state={
+	id=752
+	name="STATE_752"
+
+	history={
+		owner = HSI
+		add_core_of = HSI
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+            infrastructure = 0
+
+		}
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 1
+            infrastructure = 1
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		12724 13965 13966 13969 
+	}
+	manpower=368000
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

@@ -1,0 +1,31 @@
+state={	#Schleswig
+	id=796
+	name="STATE_796"
+
+	history={
+		owner = GER
+		victory_points = {
+			3231 5 
+		}	
+		victory_points = {
+		    8640 5
+		}	
+		victory_points = {
+			13774 10 
+		}
+		buildings = {
+            infrastructure = 4
+
+		}
+		add_core_of = GER
+		add_core_of = PRE
+		add_core_of = SHL
+	}
+
+	provinces={
+	3231 13774 8640
+	}
+	manpower=656524
+	buildings_max_level_factor=1.000
+	state_category=town
+}

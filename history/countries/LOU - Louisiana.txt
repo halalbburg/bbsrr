@@ -1,0 +1,111 @@
+﻿capital = 845
+
+set_research_slots = 3
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	gw_artillery = 1
+	gwtank = 1
+	early_fighter = 1
+	cv_early_fighter = 1
+	cv_naval_bomber1 = 1
+	cv_CAS1 = 1
+	naval_bomber1 = 1
+	CAS1 = 1
+	early_bomber = 1
+	early_submarine = 1
+	basic_submarine = 1
+	early_destroyer = 1
+	early_light_cruiser = 1
+	basic_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	basic_carrier = 1
+	transport = 1
+	superior_firepower = 1
+	base_strike = 1
+
+}
+
+set_convoys = 30
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.5.9"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	fascism = 5
+	neutrality = 0
+	democratic = 92
+	communism = 3
+}
+
+add_ideas = {
+	disarmed_nation
+	free_trade
+}
+
+create_country_leader = {
+	name = "Huey Long"
+	desc = ""
+	picture = "gfx/leaders/LOU/Huey_Long.dds"
+	expire = "1960.1.1"
+	ideology = absolute_monarchism
+	traits = {
+		skeleton
+	}
+}
+
+create_country_leader = {
+	name = "Earl Kemp Long"
+	desc = ""
+	picture = "gfx/leaders/LOU/Earl_Kemp_Long.png"
+	expire = "1960.1.1"
+	ideology = social_liberalism
+	traits = {
+		Uncle_Earl
+	}
+}
+
+create_country_leader = {
+	name = "Earl Kemp Long"
+	desc = ""
+	picture = "gfx/leaders/LOU/Earl_Kemp_Long.png"
+	expire = "1960.1.1"
+	ideology = centrism
+	traits = {
+		Earl_of_Louisiana
+	}
+}
+
+create_country_leader = {
+	name = "John Bernard"
+	desc = ""
+	picture = "gfx/leaders/LOU/John_Bernard.png"
+	expire = "1960.1.1"
+	ideology = marxism
+	traits = {
+		Labor_Organiser
+	}
+}
+
+create_country_leader = {
+	name = "Gerald L. K. Smith"
+	desc = ""
+	picture = "gfx/leaders/LOU/Gerald_L_K_Smith.png"
+	expire = "1960.1.1"
+	ideology = fascism_ideology
+	traits = {
+		Share_our_wealth
+	}
+}

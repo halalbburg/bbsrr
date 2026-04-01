@@ -1,0 +1,33 @@
+
+state={
+	id=1577
+	name="STATE_1577"
+	resources={
+		steel=4.000
+	}
+
+	history={
+		owner = FRA
+		add_core_of = ALG
+		victory_points = {
+			1145 5 
+		}
+		buildings = {
+            infrastructure = 4
+			air_base = 3
+			1145 = {
+				naval_base = 2
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		1145
+	}
+	manpower=273821
+	buildings_max_level_factor=1.000
+	state_category=town
+}

@@ -1,0 +1,28 @@
+state={
+	id=2076
+	name="STATE_2076"
+	resources={
+		steel=1
+	}
+	
+	state_category = pastoral
+
+	history={
+		owner = USA
+		buildings = {
+            infrastructure = 3
+		}
+		add_core_of = USA
+		add_claim_by = NEE
+		victory_points = {
+			11680 1 
+		}
+
+	}
+
+	provinces={
+		11680
+	}
+	manpower=81271
+	buildings_max_level_factor=1.000
+}

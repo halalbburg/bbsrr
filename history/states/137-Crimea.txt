@@ -1,0 +1,43 @@
+
+state={
+	id=137
+	name="STATE_137"
+
+	history={
+		owner = SOV
+		victory_points = {
+			9680 1 
+		}
+		victory_points = {
+			6704 1 
+		}
+		buildings = {
+            infrastructure = 1
+			dockyard = 1
+			air_base = 3
+			9680 = {
+				naval_base = 1
+				coastal_bunker = 1
+
+			}
+
+		}
+		add_core_of = SOV
+		add_core_of = CRI
+		1939.1.1 = {
+			buildings = {
+				dockyard = 2
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		6704 9677 9680 
+	}
+	manpower=439721
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

@@ -1,0 +1,22 @@
+state={
+	id=1780
+	name="STATE_1780"
+
+	history={
+		owner = GER
+		buildings = {
+            infrastructure = 3
+
+		}
+		add_core_of = GER
+		add_core_of = PRE
+		add_core_of = HAN
+	}
+
+	provinces={
+		6622
+	}
+	manpower=48236
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

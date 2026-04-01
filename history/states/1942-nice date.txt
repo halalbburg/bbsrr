@@ -1,0 +1,30 @@
+
+state={
+	id=1942
+	name="STATE_1942"
+
+	history={
+		owner = POL
+		buildings = {
+            infrastructure = 3
+		}
+		add_core_of = POL
+		1938.3.12 = {
+			add_claim_by = GER
+
+		}
+		1941.1.1 = {
+			owner = GER
+			controller = GER
+
+		}
+
+	}
+
+	provinces={
+	 13869
+	}
+	manpower=52964
+	buildings_max_level_factor=1.000
+	state_category=town
+}

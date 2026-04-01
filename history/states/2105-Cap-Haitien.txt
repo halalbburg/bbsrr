@@ -1,0 +1,29 @@
+state={
+	id=2105
+	name="STATE_2105"
+	manpower = 652740
+	
+	state_category = rural
+	
+	resources={
+		chromium=1
+	}
+	history={
+		owner = HAI
+		buildings = {
+            infrastructure = 2
+			industrial_complex = 1
+			1594 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = HAI
+		victory_points = {
+			1594 3 
+		}
+
+	}
+	provinces={
+		1594
+	}
+}

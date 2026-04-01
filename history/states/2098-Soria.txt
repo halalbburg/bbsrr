@@ -1,0 +1,24 @@
+state={
+	id=2098
+	name="STATE_2098"
+
+	history={
+		owner = SPR
+		buildings = {
+            infrastructure = 3
+			industrial_complex = 1
+		}
+		victory_points = {
+			857 2 
+		}
+		add_core_of = SPR
+
+	}
+
+	provinces={
+		857 13226 9870 3887 3859 11766
+	}
+	manpower=445532
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

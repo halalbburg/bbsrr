@@ -1,0 +1,21 @@
+
+state={
+	id=2067
+	name="STATE_2067"
+
+	history={
+		owner = GER
+		buildings = {
+            infrastructure = 2
+		}
+		add_core_of = GER
+		add_core_of = WUR
+	}
+
+	provinces={
+		694
+	}
+	manpower=68256
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

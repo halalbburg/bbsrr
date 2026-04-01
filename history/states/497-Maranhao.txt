@@ -1,0 +1,33 @@
+
+state={
+	id=497
+	name="STATE_497"
+	manpower = 1447326
+	
+	state_category = rural
+	
+	resources={
+		rubber=12 # was: 30
+	}
+
+	history={
+		owner = BRA
+		buildings = {
+            infrastructure = 1
+			industrial_complex = 1
+			air_base = 1
+			12853 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = BRA
+		victory_points = {
+			12853 1 
+		}
+
+	}
+
+	provinces={
+		12853 12999 2214 10874 
+	}
+}

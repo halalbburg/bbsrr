@@ -1,0 +1,22 @@
+
+state={
+	id=1651
+	name="STATE_1651"
+	manpower = 3010
+	
+	state_category = wasteland
+
+	history={
+		owner = USA
+		buildings = {
+            infrastructure = 0
+		}
+		add_core_of = USA
+		add_core_of = ORE
+	}
+
+	provinces={
+		13702 13726
+	}
+	
+}

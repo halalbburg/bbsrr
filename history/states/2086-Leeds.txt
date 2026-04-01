@@ -1,0 +1,41 @@
+
+state={
+	id=2086
+	name="STATE_2086"
+	manpower = 2660982
+	
+	state_category = metropolis
+	
+	resources={
+		steel=25
+	}
+
+	history={
+		owner = ENG
+		victory_points = {
+			9379 15 
+		}
+		victory_points = {
+			11297 10 
+		}
+		buildings = {
+            infrastructure = 4
+			industrial_complex = 1
+			air_base = 10
+			11297 = {
+				naval_base = 5
+			}
+		}
+		add_core_of = ENG
+		1939.1.1 = {
+			buildings = {
+				arms_factory = 1
+				industrial_complex = 2
+			}
+		}
+	}
+
+	provinces={
+		11297 9269 9379 6268
+	}
+}

@@ -1,0 +1,26 @@
+
+state={
+	id=2107
+	name="STATE_2107"
+
+	history={
+		owner = SWE
+		buildings = {
+            infrastructure = 3
+			8489 = {
+				naval_base = 1
+
+			}
+
+		}
+		add_core_of = SWE
+
+	}
+
+	provinces={
+		211 8489 
+	}
+	manpower=17439
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

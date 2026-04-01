@@ -1,0 +1,25 @@
+
+state={
+	id=1815
+	name="STATE_1815"
+
+	history={
+		owner = FRA
+		add_core_of = MLI
+		victory_points = {
+			10788 1 
+		}
+		buildings = {
+            infrastructure = 0
+
+		}
+
+	}
+
+	provinces={
+		2044 5101 10788 
+	}
+	manpower=208244
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

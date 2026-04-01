@@ -1,0 +1,25 @@
+
+state={
+	id=2065
+	name="STATE_2065"
+	manpower = 1197020
+	state_category = city
+
+	history={
+		owner = GER
+		victory_points = {
+			405 10 
+		}
+		buildings = {
+            infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = GER
+		add_core_of = PRE
+		add_core_of = HAN
+	}
+
+	provinces={
+		405 3355
+	}
+}

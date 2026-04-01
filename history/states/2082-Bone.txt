@@ -1,0 +1,30 @@
+
+state={
+	id=2082
+	name="STATE_2082"
+
+	history={
+		owner = FRA
+		add_core_of = ALG
+		victory_points = {
+			4046 1 
+		}
+		victory_points = {
+			1160 2 
+		}
+		victory_points = {
+			12034 1 
+		}		
+		buildings = {
+            infrastructure = 2
+
+		}
+	}
+
+	provinces={
+		1058 1141 1160 4046 7065 7166 9976 10059 10078 11953 12034 13077 
+	}
+	manpower=1640686
+	buildings_max_level_factor=1.000
+	state_category=town
+}

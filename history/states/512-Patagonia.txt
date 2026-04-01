@@ -1,0 +1,33 @@
+
+state={
+	id=512
+	name="STATE_512"
+	manpower = 169638
+	
+	state_category = rural
+	
+	resources={
+		oil=5 # was: 6
+	}
+
+	history={
+		owner = ARG
+		buildings = {
+            infrastructure = 2
+			10953 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			10953 10 
+		}
+		victory_points = {
+			5173 10 
+		}		
+		add_core_of = ARG
+	}
+
+	provinces={
+		2169 5173 8161 8176 10953 12946 12952 9091
+	}
+}

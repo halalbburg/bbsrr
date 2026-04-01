@@ -1,0 +1,23 @@
+state={
+	id=2104
+	name="STATE_2104"
+	manpower = 214200
+	
+	state_category = pastoral
+	
+	history={
+		owner = HAI
+		buildings = {
+            infrastructure = 1
+		}
+		add_core_of = HAI
+		add_core_of = DOM		
+		victory_points = {
+			8950 1 
+		}
+
+	}
+	provinces={
+		8950
+	}
+}

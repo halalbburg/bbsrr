@@ -1,0 +1,39 @@
+state={
+	id=191
+	name="STATE_191"
+	
+	state_category = rural
+
+	history={
+		owner = EST
+		victory_points = {
+			9221 1 
+		}
+		victory_points = {
+			308 1 
+		}		
+		victory_points = {
+			3174 5
+		}			
+		victory_points = {
+			9485 5
+		}	
+		buildings = {
+            infrastructure = 2
+
+		}
+		add_core_of = EST
+		add_core_of = LIV
+		1941.1.1 = {
+			owner = SOV
+			controller = SOV
+
+		}
+	}
+
+	provinces={
+		308 592 3174 6099 6178 6381 6408 9221 9485 11291 
+	}
+	manpower=343400
+	buildings_max_level_factor=1.000
+}

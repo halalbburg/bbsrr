@@ -1,0 +1,27 @@
+
+state={
+	id=439
+	name="STATE_439"
+
+	history={
+		owner = RAJ
+		add_core_of = RAJ
+		buildings = {
+            infrastructure = 3
+			industrial_complex = 1
+			air_base = 4
+
+		}
+		victory_points = {
+			2086 40 
+		}
+
+	}
+
+	provinces={
+		2002 2032 2086 12868
+	}
+	manpower=5784200
+	buildings_max_level_factor=1.000
+	state_category=city
+}

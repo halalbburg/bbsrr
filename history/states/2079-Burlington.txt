@@ -1,0 +1,25 @@
+state={
+	id=2079
+	name="STATE_2079"
+
+	history={
+		owner = USA
+		victory_points = {
+			7629 10
+		}		
+		buildings = {
+            infrastructure = 4
+			industrial_complex = 1
+		}
+		
+		add_core_of = USA
+		add_core_of = NEE
+	}
+
+	provinces={
+		7629
+	}
+	manpower=94743
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

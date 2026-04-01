@@ -1,0 +1,32 @@
+state={
+	id=358
+	name="STATE_358"
+	resources={
+		steel=9 # was: 24.000
+	}
+	
+	state_category = city
+
+	history={
+		owner = USA
+		buildings = {
+            infrastructure = 4
+			arms_factory = 1
+			industrial_complex = 2
+			air_base = 10
+
+		}
+		add_core_of = USA
+		add_claim_by = NEE
+		victory_points = {
+			9693 1 
+		}
+
+	}
+
+	provinces={
+		706 3806 3894 6717 6911 9673 9693 9708 9774 11650 11660 11665 
+	}
+	manpower=4793085
+	buildings_max_level_factor=1.000
+}

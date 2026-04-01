@@ -1,0 +1,41 @@
+
+state={
+	id=130
+	name="STATE_130"
+	manpower = 1773988
+	
+	state_category = large_town
+	
+	resources={
+		steel=15
+	}
+
+	history={
+		owner = ENG
+		victory_points = {
+			9315 3
+		}
+		victory_points = {
+			9250 5
+		}	
+		victory_points = {
+			3353 1
+		}			
+		buildings = {
+            infrastructure = 3
+			industrial_complex = 1
+			3353 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = ENG
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 2
+			}
+		}
+	}
+	provinces={
+	 9315 11382 9250 6237 3353
+	}
+}

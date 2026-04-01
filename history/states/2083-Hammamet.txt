@@ -1,0 +1,22 @@
+state={
+	id=2083
+	name="STATE_2083"
+	resources={
+		steel=1.000
+	}
+
+	history={
+		owner = FRA
+		buildings = {
+            infrastructure = 2
+		}
+		add_core_of = TUN
+	}
+
+	provinces={
+		7180 10091 
+	}
+	manpower=96936
+	buildings_max_level_factor=1.000
+	state_category=large_town
+}

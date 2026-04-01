@@ -1,0 +1,29 @@
+
+state={
+	id=356
+	name="STATE_356"
+
+	history={
+		owner = TUR
+		victory_points = {
+			6938 1 
+		}
+		buildings = {
+            infrastructure = 1
+			979 = {
+				naval_base = 1
+
+			}
+
+		}
+		add_core_of = TUR
+
+	}
+
+	provinces={
+		6978 979 3982 6920 6938 9844 9871 
+	}
+	manpower=790589
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

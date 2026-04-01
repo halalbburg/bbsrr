@@ -1,0 +1,21 @@
+
+state={
+	id=1650
+	name="STATE_1650"
+	manpower = 9023
+	
+	state_category = pastoral
+
+	history={
+		owner = USA
+		buildings = {
+            infrastructure = 1
+		}
+		add_core_of = USA
+		add_core_of = ORE
+	}
+
+	provinces={
+		13658
+	}
+}

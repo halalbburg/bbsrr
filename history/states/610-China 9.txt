@@ -1,0 +1,24 @@
+
+state={
+	id=610
+	name="STATE_610"
+
+	history={
+		owner = MAN
+		add_core_of = CHI
+		add_core_of = MAN
+		add_core_of = PRC
+		buildings = {
+            infrastructure = 2
+
+		}
+
+	}
+
+	provinces={
+		934 3814 3934 6837 6898 9788 9927 11855 11886 
+	}
+	manpower=691383
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

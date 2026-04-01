@@ -1,0 +1,27 @@
+
+state={
+	id=2080
+	name="STATE_2080"
+	resources={
+		steel=6.000
+	}
+
+	history={
+		owner = FRA
+		add_core_of = ALG
+		victory_points = {
+			3991 2 
+		}
+		buildings = {
+            infrastructure = 1
+		}
+
+	}
+
+	provinces={
+		3991 4018 4116 4150 7008 10045 11923 12020 
+	}
+	manpower=1507221
+	buildings_max_level_factor=1.000
+	state_category=town
+}

@@ -1,0 +1,35 @@
+
+state={
+	id=2068
+	name="STATE_2068"
+
+	history={
+		owner = GER
+		victory_points = {
+			241 10 
+		}
+		buildings = {
+            infrastructure = 5
+			dockyard = 1
+			241 = {
+				naval_base = 10
+			}			
+		}
+		add_core_of = GER
+		add_core_of = PRE
+		add_core_of = HAN
+		1939.1.1 = {
+			buildings = {
+				dockyard = 2
+			}
+		}
+
+	}
+
+	provinces={
+		241
+	}
+	manpower=146274
+	buildings_max_level_factor=1.000
+	state_category=large_city
+}

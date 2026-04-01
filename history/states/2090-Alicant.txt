@@ -1,0 +1,26 @@
+
+state={
+	id=2090
+	name="STATE_2090"
+	manpower = 1979294
+	
+	state_category = rural
+
+	history={
+		owner = SPR
+		victory_points = {
+			4098 3
+		}
+		buildings = {
+            infrastructure = 3
+			4098 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = SPR
+	}
+
+	provinces={
+		4098 962 9889
+	}
+}

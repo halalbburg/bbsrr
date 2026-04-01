@@ -1,0 +1,25 @@
+
+state={
+	id=2063
+	name="STATE_2063"
+
+	history={
+		owner = GER
+		victory_points = {
+			3234 2
+		}			
+		buildings = {
+            infrastructure = 3
+		}
+		add_core_of = GER
+		add_core_of = PRE
+		add_core_of = HAN
+	}
+
+	provinces={
+	 3234
+	}
+	manpower=98251
+	buildings_max_level_factor=1.000
+	state_category=town
+}

@@ -1,0 +1,24 @@
+state={
+	id=2102
+	name="STATE_2102"
+
+	history={
+		owner = TUR
+		victory_points = {
+			9861 1 
+		}
+		buildings = {
+            infrastructure = 2
+
+		}
+		add_core_of = TUR
+
+	}
+
+	provinces={
+		9861 3870 
+	}
+	manpower=128806
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+}

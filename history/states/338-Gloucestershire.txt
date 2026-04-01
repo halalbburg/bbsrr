@@ -1,0 +1,30 @@
+
+state={
+	id=338
+	name="STATE_338"
+	manpower = 802408
+	resources={
+		steel=2
+	}
+
+	state_category = large_town
+
+	history={
+		owner = ENG
+		victory_points = {
+			3369 5 
+		}
+		buildings = {
+            infrastructure = 3
+			air_base = 2
+			3369 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = ENG
+	}
+
+	provinces={
+		3369 6351 11471
+	}
+}

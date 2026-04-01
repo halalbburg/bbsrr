@@ -1,0 +1,29 @@
+
+state={
+	id=2092
+	name="STATE_2092"
+	manpower = 1002057
+	
+	state_category = large_town
+
+	history={
+		owner = SPR
+		victory_points = {
+			6836 10
+		}
+		victory_points = {
+			6865 1
+		}
+		buildings = {
+            infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+		}
+		add_core_of = SPR
+		add_core_of = CAT
+	}
+
+	provinces={
+		6836 6865 9797 3898 897 872 
+	}
+}

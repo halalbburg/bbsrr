@@ -1,0 +1,25 @@
+
+state={
+	id=1743
+	name="STATE_1743"
+
+	history={
+		owner = MAN
+		add_core_of = CHI
+		add_core_of = MAN
+		add_core_of = PRC
+		buildings = {
+            infrastructure = 2
+			industrial_complex = 1
+
+		}
+
+	}
+
+	provinces={
+	6964 9897 6806 783 9766 973
+	}
+	manpower=379277
+	buildings_max_level_factor=1.000
+	state_category=rural
+}
